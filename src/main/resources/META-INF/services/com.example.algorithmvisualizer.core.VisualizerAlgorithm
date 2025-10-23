@@ -1,0 +1,9 @@
+com.example.algorithmvisualizer.algorithms.sorting.BubbleSortVisualizer
+com.example.algorithmvisualizer.algorithms.sorting.InsertionSortVisualizer
+com.example.algorithmvisualizer.algorithms.sorting.SelectionSortVisualizer
+com.example.algorithmvisualizer.algorithms.sorting.QuickSortVisualizer
+com.example.algorithmvisualizer.algorithms.sorting.MergeSortVisualizer
+com.example.algorithmvisualizer.algorithms.pathfinding.DijkstraVisualizer
+com.example.algorithmvisualizer.algorithms.graph.BFSVisualizer
+com.example.algorithmvisualizer.algorithms.graph.DFSVisualizer
+com.example.algorithmvisualizer.algorithms.pathfinding.AStarVisualizer 
